@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klippfabrikken</title>
+<style>
+  :root { color-scheme: dark; --bg: oklch(0.16 0.02 250); --tekst: oklch(0.96 0.005 250); --sek: oklch(0.75 0.02 250); --ramme: oklch(1 0 0 / 0.1); --aksent: oklch(0.72 0.17 240); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(in oklch ellipse 80% 50% at 50% -10%, oklch(0.45 0.15 245 / 0.45), transparent 70%), var(--bg); color: var(--tekst); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; }
+  h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1; letter-spacing: -0.04em; margin: 0 0 20px; }
+  h2 { font-size: 26px; letter-spacing: -0.02em; margin: 56px 0 12px; padding-top: 32px; border-top: 1px solid var(--ramme); }
+  h3 { font-size: 17px; margin: 28px 0 6px; }
+  p, li { color: var(--sek); }
+  strong { color: var(--tekst); }
+  a { color: var(--aksent); }
+  nav { display: flex; gap: 20px; margin-bottom: 48px; font-weight: 600; }
+  nav a { text-decoration: none; }
+  .liten { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="#about">About</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms</a></nav>
+
+  <h1 id="about">Klippfabrikken</h1>
+  <p><strong>Klippfabrikken</strong> is a private, single-user tool that turns long videos and streams into short vertical clips (YouTube Shorts). The owner reviews and approves every clip by hand. Approved clips are then uploaded to the owner's own YouTube channels on a schedule.</p>
+  <p>The tool runs only on the owner's own computer. It is not a public service, and nobody else can sign up or use it.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p class="liten">Last updated: 5 December 2026</p>
+
+  <h3>What the app accesses</h3>
+  <p>With the owner's permission, through Google sign-in (OAuth), the app uses these YouTube permissions on the owner's own channels:</p>
+  <ul>
+    <li><strong>Upload videos</strong> (youtube.upload): to publish clips the owner has approved.</li>
+    <li><strong>Read channel information</strong> (youtube.readonly): to show which channel is connected.</li>
+    <li><strong>Read YouTube Analytics</strong> (yt-analytics.readonly): to see how the uploaded clips perform (views, watch percentage). This helps choose better clips in the future.</li>
+  </ul>
+
+  <h3>How the data is stored</h3>
+  <p>Sign-in tokens and statistics are stored only on the owner's own computer. They are never sent to any server run by the app, because there is none. The app does not use cookies, advertising or tracking.</p>
+
+  <h3>Sharing</h3>
+  <p>No data is sold or shared with third parties. Data is only sent to Google/YouTube, as needed to upload videos and read statistics for the owner's own channels.</p>
+
+  <h3>Google API Services</h3>
+  <p>Klippfabrikken's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The app uses YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h3>Removing access</h3>
+  <p>Access can be removed at any time in the app ("Disconnect"), or in your Google account under <a href="https://myaccount.google.com/permissions">Third-party apps &amp; services</a>. Deleting the app's folder on the computer deletes all stored data.</p>
+
+  <h2 id="terms">Terms</h2>
+  <p>Klippfabrikken is a personal tool provided as is, without warranty. Clips credit the original creator and link to the source video. Rights holders who want a clip removed can contact the channel through its YouTube "About" page, and the clip will be taken down.</p>
+</main>
+</body>
+</html>
